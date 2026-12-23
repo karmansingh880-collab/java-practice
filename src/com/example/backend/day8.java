@@ -20,6 +20,7 @@ class SafeAccount{
         }
         this.balance=balance;
     }
+    double getBalance() { return balance; }
     void withdraw(double amount) throws InsufficientBalanceException {       // changed
         if (amount <= 0) {
             throw new IllegalArgumentException("Invalid amount: " + amount);
@@ -63,15 +64,16 @@ enum TransactionType{DEPOSIT, WITHDRAW, TRANSFER
 public class day8 {
     public static void main(String[] args){
         SafeAccount a = new SafeAccount("Ravi", 500);
-        double[] amounts = {100, -100, 99999};
-        for (double amt : amounts) {
-            try {
-                a.withdraw(amt);
-                System.out.println("OK: " + amt);
-            } catch (IllegalArgumentException | InsufficientBalanceException e) {
-                System.out.println("Failed: " + e.getMessage());
-            }
+        SafeAccount b = new SafeAccount("Asha", 100);
+
+        try {
+            a.transfer(b, 9999);
+            System.out.println("OK");
+        } catch (InsufficientBalanceException e) {
+            System.out.println("Low balance: " + e.getMessage());
+        } catch (IllegalArgumentException e) {
+            System.out.println("Wrong input: " + e.getMessage());
         }
-        System.out.println(a.getCounts());
+        System.out.println(a.getBalance() + " " + b.getBalance());   // 300.0 300.0
     }
 }
