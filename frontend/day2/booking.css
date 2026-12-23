@@ -1,0 +1,13 @@
+.seat {
+    /* TODO 6: background-color green, color white, padding, border, margin */
+    background-color:green;
+    color:white;
+    padding:20px;
+    border:2px solid darkgreen;
+    margin:20px;
+}
+
+.booked {
+    /* TODO 7: background-color grey */
+    background-color: grey;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Seat Booking</title>
+    <!-- TODO 1: link booking.css -->
+    <link rel="stylesheet" href="booking.css">
+
+</head>
+<body>
+<!-- TODO 2: h1 with "Book a seat" -->
+<h1>Book a Seat</h1>
+
+<h2>Seats</h2>
+<button class="seat">A1</button>
+<button class="seat booked" disabled>A2</button>
+<!-- TODO 3: buttons A3 to A6, one more of them booked -->
+<button class="seat">A3</button>
+<button class="seat booked" disabled>A4</button>
+<button class="seat">A5</button>
+<button class="seat booked" disabled>A6</button>
+
+<h2>Your details</h2>
+<form>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="row">Row</label>
+    <select id="row" name="row">
+        <option value="A">A</option>
+        <!-- TODO 4: options B and C -->
+        <option value="B">B</option>
+        <option value="C">C</option>
+    </select>
+
+    <!-- TODO 5: label and input for the seat number:
+
+         type="number", id and name "number", min="1", required -->
+    <label>Seat Number</label>
+    <input type="number" id="number" name="number" min="1" required>
+    <button type="submit">Book</button>
+</form>
+</body>
+</html>
