@@ -1,0 +1,17 @@
+body{
+    font-family:"Algerian";
+    margin:5%;
+}
+
+h1{
+    color: aqua;
+}
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+button{
+    background-color: aqua;
+    color: brown;
+    padding: 5px;
+}
