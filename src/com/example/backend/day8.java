@@ -67,7 +67,7 @@ public class day8 {
         SafeAccount b = new SafeAccount("Asha", 100);
 
         try {
-            a.transfer(b, 9999);
+            a.transfer(b, 200);
             System.out.println("OK");
         } catch (InsufficientBalanceException e) {
             System.out.println("Low balance: " + e.getMessage());
